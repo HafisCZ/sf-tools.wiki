@@ -185,7 +185,7 @@ _The default options can be overwritten by local options, but will not be affect
 |`Inactive Time`|`expr player.Timestamp - player.LastOnline`<br>`format duration(this)`<br>`flip on`<br>`difference off`<br>`statistics off`|
 |`Timestamp`|`expr player.Timestamp`<br>`format datetime(this)`<br>`difference off`<br>`statistics off`|
 |`Guild Joined`|`expr player.Group.Joined`<br>`format this ? datetime(this) : ''`<br>`difference off`<br>`statistics off`|
-|`Gladiator`|`expr player.Fortress.Gladiator`<br>`format { 0: '', 1: '1+', 5: '5+', 10: '10+', 15: '15' }[this]  (this == 0 ? '' : (this == 1 ? '1+' : (this == 5 ? '5+' : (this == 10 ? '10+' : 15))))`|
+|`Gladiator`|`expr player.Fortress.Gladiator`<br>`format { 0: '', 1: '1+', 5: '5+', 10: '10+', 15: '15' }[this]`|
 |`1 Catacombs`|`expr max(0, player.Dungeons.Normal[0] - 2)`|
 |`2 Mines`|`expr max(0, player.Dungeons.Normal[1] - 2)`|
 |`3 Ruins`|`expr max(0, player.Dungeons.Normal[2] - 2)`|
