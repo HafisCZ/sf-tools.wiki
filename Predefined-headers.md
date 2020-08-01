@@ -2,6 +2,7 @@ Creating a header with a reserved name will use all default options unless there
 
 _The default options can be overwritten by local options, but will not be affected by shared or category-shared options._
 
+# Public
 |Header|Default options|
 |:-:|:--|
 |`ID`|`expr player.ID`<br>`difference off`<br>`statistics off`|
@@ -231,3 +232,82 @@ _The default options can be overwritten by local options, but will not be affect
 |`Grave Robbers Prayer`|`expr player.Items.Ring.HasEnchantment ? 1 : 0`<br>`difference off`<br>`statistics off`|
 |`Robber Baron Ritual`|`expr player.Items.Misc.HasEnchantment ? 1 : 0`<br>`difference off`<br>`statistics off`|
 |`Sword of Vengeance`|`expr (player.Items.Wpn1.HasEnchantment ? 1 : 0) + (player.Items.Wpn2.HasEnchantment ? 1 : 0)`<br>`difference off`<br>`statistics off`|
+
+# Guild Members
+These headers are limited only to guild members and will return ? (`undefined`) when used with other players.
+|Header|Default options|
+|:-:|:--|
+|`Knights`|`expr player.Fortress.Knights`|
+|`Treasure`|`expr player.Group.Treasure`|
+|`Instructor`|`expr player.Group.Instructor`<br>`width 100`|
+|`Pet`|`expr player.Group.Pet`|
+|`Guild Portal Floor`|`expr player.Group.Group.PortalFloor`|
+|`Guild Portal Life`|`expr player.Group.Group.PortalLife`|
+|`Guild Portal Percent`|`expr player.Group.Group.PortalPercent`|
+
+# Private
+These headers are limited only to own characters and will return ? (`undefined`) when used with other players.
+|Header|Default options|
+|:-:|:--|
+|`Wood`|`expr player.Fortress.Wood`|
+|`Stone`|`expr player.Fortress.Stone`|
+|`Aura`|`expr player.Toilet.Aura`<br>`statistics off`|
+|`Twister`|`expr player.Dungeons.Twister ? max(0, player.Dungeons.Twister - 2) : undefined`<br>`statistics off`|
+|`Shrooms`|`expr player.Mushrooms.Current`<br>`statistics off`|
+|`Shrooms Total`|`expr player.Mushrooms.Total`<br>`statistics off`|
+|`Shrooms Free`|`expr player.Mushrooms.Free`<br>`statistics off`|
+|`Shrooms Paid`|`expr player.Mushrooms.Paid`<br>`statistics off`|
+|`Hourglass`|`expr player.Hourglass`<br>`statistics off`|
+|`Own Dungeon`|`expr ? player.Dungeons.Extra.Normal.Total`<br>`statistics off`<br>`width 120`|
+|`Youtube`|`expr player.Dungeons.Extra ? max(0, player.Dungeons.Extra.Youtube - 2) : undefined`<br>`statistics off`<br>`width 120`|
+|`Own Shadow`|`expr player.Dungeons.Extra.Shadow.Total`<br>`statistics off`<br>`width 120`|
+|`Own Dungeon Unlocked`|`expr player.Dungeons.Extra.Normal.Unlocked`<br>`statistics off`<br>`width 120`|
+|`Own Shadow Unlocked`|`expr player.Dungeons.Extra.Shadow.Unlocked`<br>`statistics off`<br>`width 120`|
+|`Potion Expire`|`expr player.Own ? min(map(filter(player.Potions, (p) -> { p.Size > 0 }), (p) -> { p.Expire })) : undefined`<br>`format x ? datetime(x) : '?'`<br>`width 160`<br>`difference off`<br>`statistics off`|
+|`Crystals`|`expr player.Crystals`<br>`statistics off`|
+|`Metal`|`expr player.Metal`<br>`statistics off`|
+|`15 Academy`|`expr player.Dungeons.Extra ? max(0, player.Dungeons.Extra.Normal[0] - 2) : undefined`|
+|`16 Hemorridor`|`expr player.Dungeons.Extra ? max(0, player.Dungeons.Extra.Normal[1] - 2) : undefined`|
+|`17 Nordic`|`expr player.Dungeons.Extra ? max(0, player.Dungeons.Extra.Normal[2] - 2) : undefined`|
+|`18 Greek`|`expr player.Dungeons.Extra ? max(0, player.Dungeons.Extra.Normal[3] - 2) : undefined`|
+|`S15 Academy`|`expr player.Dungeons.Extra ? max(0, player.Dungeons.Extra.Shadow[0] - 2) : undefined`|
+|`S16 Hemorridor`|`expr player.Dungeons.Extra ? max(0, player.Dungeons.Extra.Shadow[1] - 2) : undefined`|
+|`S17 Nordic`|`expr player.Dungeons.Extra ? max(0, player.Dungeons.Extra.Shadow[2] - 2) : undefined`|
+|`S18 Greek`|`expr player.Dungeons.Extra ? max(0, player.Dungeons.Extra.Shadow[3] - 2) : undefined`|
+|`Scrolls`|`expr player.Witch.Stage`|
+|`Witch Items`|`expr player.Witch.Items`|
+|`Witch Items Required`|`expr player.Witch.ItemsNext`|
+|`Registered`|`expr player.Registered`<br>`format x ? datetime(x) : ''`<br>`width 160`<br>`difference off`<br>`statistics off`|
+|`Heart of Darkness`|`expr player.Underworld.Heart`<br>`difference off`<br>`statistics off`|
+|`Underworld Gate`|`expr player.Underworld.Gate`<br>`difference off`<br>`statistics off`|
+|`Gold Pit`|`expr player.Underworld.GoldPit`<br>`difference off`<br>`statistics off`|
+|`Extractor`|`expr player.Underworld.Extractor`<br>`difference off`<br>`statistics off`|
+|`Goblin Pit`|`expr player.Underworld.GoblinPit`<br>`difference off`<br>`statistics off`|
+|`Torture Chamber`|`expr player.Underworld.Torture`<br>`difference off`<br>`statistics off`|
+|`Gladiator Trainer`|`expr player.Underworld.Gladiator`<br>`difference off`<br>`statistics off`|
+|`Troll Block`|`expr player.Underworld.TrollBlock`<br>`difference off`<br>`statistics off`|
+|`Time Machine`|`expr player.Underworld.TimeMachine`<br>`difference off`<br>`statistics off`|
+|`Keeper`|`expr player.Underworld.Keeper`<br>`difference off`<br>`statistics off`|
+|`Souls`|`expr player.Underworld.Souls`<br>`difference off`<br>`statistics off`|
+|`Extractor Max`|`expr player.Underworld.ExtractorMax`<br>`difference off`<br>`statistics off`|
+|`Max Souls`|`expr player.Underworld.MaxSouls`<br>`difference off`<br>`statistics off`|
+|`Extractor Hourly`|`expr player.Underworld.ExtractorHourly`<br>`difference off`<br>`statistics off`|
+|`Gold Pit Max`|`expr player.Underworld.GoldPitMax`<br>`format x ? fnumber(x) : undefined`<br>`difference off`<br>`statistics off`|
+|`Gold Pit Hourly`|`expr player.Underworld.GoldPitHourly`<br>`format x ? fnumber(x) : undefined`<br>`difference off`<br>`statistics off`|
+|`Time Machine Thirst`|`expr player.Underworld.TimeMachineThirst`<br>`difference off`<br>`statistics off`|
+|`Time Machine Max`|`expr player.Underworld.TimeMachineMax`<br>`difference off`<br>`statistics off`|
+|`Time Machine Daily`|`expr player.Underworld.TimeMachineDaily`<br>`difference off`<br>`statistics off`|
+|`Underworld Building`|`expr player.Underworld.Upgrade.Building`<br>`width 180`<br>`format x ? UnderworldBuildings[x] : ''`<br>`difference off`<br>`statistics off`|
+|`Underworld Building Finish`|`expr player.Underworld ? player.Underworld.Upgrade.Finish : -1`<br>`format x < 0 ? '' : datetime(x)`<br>`difference off`<br>`statistics off`|
+|`Woodcutter Max`|`expr player.Fortress.WoodcutterMax`<br>`difference off`<br>`statistics off`|
+|`Quarry Max`|`expr player.Fortress.QuarryMax`<br>`difference off`<br>`statistics off`|
+|`Academy Max`|`expr player.Fortress.AcademyMax`<br>`difference off`<br>`statistics off`|
+|`Wood Capacity`|`expr player.Fortress.MaxWood`<br>`difference off`<br>`statistics off`|
+|`Stone Capacity`|`expr player.Fortress.MaxStone`<br>`difference off`<br>`statistics off`|
+|`Sacrifices`|`expr player.Idle.Sacrifices`<br>`difference off`<br>`statistics off`|
+|`Money`|`expr player.Idle.Money`<br>`difference off`<br>`statistics off`|
+|`Runes Collected`|`expr player.Idle.Runes`<br>`difference off`<br>`statistics off`|
+|`Runes Ready`|`expr player.Idle.ReadyRunes`<br>`difference off`<br>`statistics off`|
+|`Idle Upgrades`|`expr player.Idle.Upgrades.Total`<br>`difference off`<br>`statistics off`|
+|`Speed Upgrades`|`expr player.Idle.Upgrades.Speed`<br>`difference off`<br>`statistics off`|
+|`Money Upgrades`|`expr player.Idle.Upgrades.Money`<br>`difference off`<br>`statistics off`|
