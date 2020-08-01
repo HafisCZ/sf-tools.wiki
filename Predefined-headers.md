@@ -179,7 +179,7 @@ _The default options can be overwritten by local options, but will not be affect
 |`Album`|`expr trunc(10000 * player.Book / @scrapbook) / 100`<br>`format fixed(this, 2) + '%'`<br>`width 130`<br>`decimal on`|
 |`Album Items`|`expr player.Book`<br>`width 130`|
 |`Fortress Rank`|`expr player.Fortress.Rank`<br>`flip on`<br>`width 130`|
-|`Building`|`expr player.Fortress.Upgrade.Building`<br>`width 180`<br>`format FortressBuildings[this] || ''`<br>`difference off`<br>`statistics off`|
+|`Building`|`expr player.Fortress.Upgrade.Building`<br>`width 180`<br>`format FortressBuildings[this]` || ''`<br>`difference off`<br>`statistics off`|
 |`Building Finish`|`expr player.Fortress.Upgrade.Finish`<br>`format this < 0 ? '' : datetime(this)`<br>`difference off`<br>`statistics off`|
 |`Last Active`|`expr player.LastOnline`<br>`format datetime(this)`<br>`difference off`<br>`statistics off`|
 |`Inactive Time`|`expr player.Timestamp - player.LastOnline`<br>`format duration(this)`<br>`flip on`<br>`difference off`<br>`statistics off`|
