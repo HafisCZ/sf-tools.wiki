@@ -24,3 +24,4 @@
 | `gradient` | 2 Colors, Number | Returns a color from a point between two specified colors | `gradient('000000', 'ffffff', 0.5)`<br>= `#7f7f7fff` |
 | `gradient` | Object, Number | Returns a color from a point between any amount of specified colors.<br>You need to supply an array with values and colors.| `gradient({ 0: '000000', 1: 'ffffff' }, 0.5)`<br>= `#7f7f7fff` |
 | `random` | | Returns a random number between 0 and 1 |`random()`<br>= `0.477551` |
+| `format` | String, Anything | Creates a formatted string | `format('{0}: {1}', 1, 2)`<br>= `'1: 2'` |
