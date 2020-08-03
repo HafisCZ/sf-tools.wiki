@@ -16,10 +16,11 @@ format MountSizes(this)
 
 |Index|Value|
 |:--|:--|
-|0|25|
-|1|50|
-|2|75|
-|...|...|
+|0||
+|1|10|
+|2|20|
+|3|30|
+|4|50|
 
 * `ItemTypes`: Types of items
 
