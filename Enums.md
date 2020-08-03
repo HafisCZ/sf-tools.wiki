@@ -4,7 +4,7 @@
 ```
 header My Mount
 expr Mount
-format MountSizes(this)
+format MountSizes[this]
 ```
 
 ## Available enums
