@@ -8,4 +8,4 @@
 ![Save All as HAR](https://sftools.mar21.eu/res/tut1.png)
 6. Now navigate over to the **Files** tab inside the **Statistics** module. Click **upload** button and select the file you've just saved.
 ![Import](https://sftools.mar21.eu/res/tut2.png)
-7. If everything went well then new entry should pop up with a correct server version and non-zero number of players
+7. If everything went well then new entry should pop up with a proper server version and non-zero number of players
