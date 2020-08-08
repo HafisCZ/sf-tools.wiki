@@ -7,7 +7,6 @@
 | `abs` | Number | Removes sign from a number | `abs(-4)`<br>= `4` |
 | `fixed` | Number | Creates a string from a number with a fixed amount of decimal places | `fixed(1.3, 3)`<br>= `'1.300'` |
 | `datetime` | Number | Creates a datetime string from a timestamp | `datetime(1596045850000)`<br>= `'29.07.2020 20:04'` |
-| `number` | Number | Returns a integer or a floating number with 2 decimal places | `number(1.1)`<br>= `'1.10'` |
 | `duration` | Number | Returns a string with duration as DD:HH:MM | `duration(60000)`<br>= `'00:00:01'` |
 | `date` | Number | Creates a date string from a timestamp | `date(1596045850000)`<br>= `'29.07.2020'` |
 | `fnumber` | Number | Creates a formatted string from a number with spacing | `fnumber(10000)`<br>= `'10 000'` |
@@ -25,3 +24,5 @@
 | `gradient` | Object, Number | Returns a color from a point between any amount of specified colors.<br>You need to supply an array with values and colors.| `gradient({ 0: '000000', 1: 'ffffff' }, 0.5)`<br>= `#7f7f7fff` |
 | `random` | | Returns a random number between 0 and 1 |`random()`<br>= `0.477551` |
 | `format` | String, Anything | Creates a formatted string | `format('{0}: {1}', 1, 2)`<br>= `'1: 2'` |
+| `enumber` | Number, Number | Creates a exponential number string | `enumber(1100, 1)`<br>= `1.1e3` |
+| `nnumber` | Number | Creates a named number string | `nnumber(1000000)`<br>= `1M` |
