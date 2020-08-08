@@ -119,7 +119,7 @@ _The default options can be overwritten by local options, but will not be affect
 |`Damage Avg 2`|`expr player.Damage2.Avg`|
 |`Space`|`expr 5 + player.Fortress.Treasury`|
 |`Mirror`|`expr player.Mirror ? 13 : player.MirrorPieces`|
-|`Equipment`|`expr each(player.Items, (item) -> { item.Attributes[0] > 0 ? item.getItemLevel() : 0 })`<br>`width 130`|
+|`Equipment`|`expr each(Items, Attributes[0] > 0 ? this.getItemLevel() : 0)`<br>`width 130`|
 |`Tower`|`expr player.Dungeons.Tower`|
 |`Raids`|`expr player.Dungeons.Raid`|
 |`Portal`|`expr player.Dungeons.Player`|
@@ -222,7 +222,7 @@ _The default options can be overwritten by local options, but will not be affect
 |`XP`|`expr player.XP`<br>`format fnumber(this)`<br>`format difference on`<br>`statistics off`|
 |`XP Required`|`expr player.XPNext`<br>`format fnumber(this)`<br>`format difference on`<br>`statistics off`|
 |`XP Total`|`expr player.XPTotal`<br>`format fnumber(this)`<br>`format difference on`<br>`statistics off`|
-|`Enchantments`|`expr each(player.Items, (item) -> { item.HasEnchantment ? 1 : 0 })`|
+|`Enchantments`|`expr each(Items, HasEnchantment })`|
 |`Archeological Aura`|`expr player.Items.Head.HasEnchantment ? 1 : 0`<br>`difference off`<br>`statistics off`|
 |`Marios Beard`|`expr player.Items.Body.HasEnchantment ? 1 : 0`<br>`difference off`<br>`statistics off`|
 |`Shadow of the Cowboy`|`expr player.Items.Hand.HasEnchantment ? 1 : 0`<br>`difference off`<br>`statistics off`|
@@ -263,7 +263,7 @@ These headers are limited only to own characters and will return ? (`undefined`)
 |`Own Shadow`|`expr player.Dungeons.Extra.Shadow.Total`<br>`statistics off`<br>`width 120`|
 |`Own Dungeon Unlocked`|`expr player.Dungeons.Extra.Normal.Unlocked`<br>`statistics off`<br>`width 120`|
 |`Own Shadow Unlocked`|`expr player.Dungeons.Extra.Shadow.Unlocked`<br>`statistics off`<br>`width 120`|
-|`Potion Expire`|`expr player.Own ? min(map(filter(player.Potions, (p) -> { p.Size > 0 }), (p) -> { p.Expire })) : undefined`<br>`format x ? datetime(x) : '?'`<br>`width 160`<br>`difference off`<br>`statistics off`|
+|`Potion Expire`|`expr player.Own ? min(map(filter(Potions, Size }), Expire)) : undefined`<br>`format x ? datetime(x) : '?'`<br>`width 160`<br>`difference off`<br>`statistics off`|
 |`Crystals`|`expr player.Crystals`<br>`statistics off`|
 |`Metal`|`expr player.Metal`<br>`statistics off`|
 |`15 Academy`|`expr player.Dungeons.Extra ? max(0, player.Dungeons.Extra.Normal[0] - 2) : undefined`|
