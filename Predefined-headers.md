@@ -305,9 +305,9 @@ These headers are limited only to own characters and will return ? (`undefined`)
 |`Wood Capacity`|`expr player.Fortress.MaxWood`<br>`difference off`<br>`statistics off`|
 |`Stone Capacity`|`expr player.Fortress.MaxStone`<br>`difference off`<br>`statistics off`|
 |`Sacrifices`|`expr player.Idle.Sacrifices`<br>`difference off`<br>`statistics off`|
-|`Money`|`expr player.Idle.Money`<br>`difference off`<br>`statistics off`|
-|`Runes Collected`|`expr player.Idle.Runes`<br>`difference off`<br>`statistics off`|
-|`Runes Ready`|`expr player.Idle.ReadyRunes`<br>`difference off`<br>`statistics off`|
+|`Money`|`expr player.Idle.Money`<br>`format enumber(this, 3)`<br>`difference off`<br>`statistics off`|
+|`Runes Collected`|`expr player.Idle.Runes`<br>`format enumber(this, 3)`<br>`difference off`<br>`statistics off`|
+|`Runes Ready`|`expr player.Idle.ReadyRunes`<br>`format enumber(this, 3)`<br>`difference off`<br>`statistics off`|
 |`Idle Upgrades`|`expr player.Idle.Upgrades.Total`<br>`difference off`<br>`statistics off`|
 |`Speed Upgrades`|`expr player.Idle.Upgrades.Speed`<br>`difference off`<br>`statistics off`|
 |`Money Upgrades`|`expr player.Idle.Upgrades.Money`<br>`difference off`<br>`statistics off`|
