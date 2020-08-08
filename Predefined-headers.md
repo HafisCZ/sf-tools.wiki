@@ -222,7 +222,7 @@ _The default options can be overwritten by local options, but will not be affect
 |`XP`|`expr player.XP`<br>`format fnumber(this)`<br>`format difference on`<br>`statistics off`|
 |`XP Required`|`expr player.XPNext`<br>`format fnumber(this)`<br>`format difference on`<br>`statistics off`|
 |`XP Total`|`expr player.XPTotal`<br>`format fnumber(this)`<br>`format difference on`<br>`statistics off`|
-|`Enchantments`|`expr each(Items, HasEnchantment })`|
+|`Enchantments`|`expr each(Items, HasEnchantment)`|
 |`Archeological Aura`|`expr player.Items.Head.HasEnchantment ? 1 : 0`<br>`difference off`<br>`statistics off`|
 |`Marios Beard`|`expr player.Items.Body.HasEnchantment ? 1 : 0`<br>`difference off`<br>`statistics off`|
 |`Shadow of the Cowboy`|`expr player.Items.Hand.HasEnchantment ? 1 : 0`<br>`difference off`<br>`statistics off`|
@@ -263,7 +263,7 @@ These headers are limited only to own characters and will return ? (`undefined`)
 |`Own Shadow`|`expr player.Dungeons.Extra.Shadow.Total`<br>`statistics off`<br>`width 120`|
 |`Own Dungeon Unlocked`|`expr player.Dungeons.Extra.Normal.Unlocked`<br>`statistics off`<br>`width 120`|
 |`Own Shadow Unlocked`|`expr player.Dungeons.Extra.Shadow.Unlocked`<br>`statistics off`<br>`width 120`|
-|`Potion Expire`|`expr player.Own ? min(map(filter(Potions, Size }), Expire)) : undefined`<br>`format x ? datetime(x) : '?'`<br>`width 160`<br>`difference off`<br>`statistics off`|
+|`Potion Expire`|`expr player.Own ? min(map(filter(Potions, Size), Expire)) : undefined`<br>`format this ? datetime(this) : '?'`<br>`width 160`<br>`difference off`<br>`statistics off`|
 |`Crystals`|`expr player.Crystals`<br>`statistics off`|
 |`Metal`|`expr player.Metal`<br>`statistics off`|
 |`15 Academy`|`expr player.Dungeons.Extra ? max(0, player.Dungeons.Extra.Normal[0] - 2) : undefined`|
@@ -277,7 +277,7 @@ These headers are limited only to own characters and will return ? (`undefined`)
 |`Scrolls`|`expr player.Witch.Stage`|
 |`Witch Items`|`expr player.Witch.Items`|
 |`Witch Items Required`|`expr player.Witch.ItemsNext`|
-|`Registered`|`expr player.Registered`<br>`format x ? datetime(x) : ''`<br>`width 160`<br>`difference off`<br>`statistics off`|
+|`Registered`|`expr player.Registered`<br>`format this ? datetime(this) : ''`<br>`width 160`<br>`difference off`<br>`statistics off`|
 |`Heart of Darkness`|`expr player.Underworld.Heart`<br>`difference off`<br>`statistics off`|
 |`Underworld Gate`|`expr player.Underworld.Gate`<br>`difference off`<br>`statistics off`|
 |`Gold Pit`|`expr player.Underworld.GoldPit`<br>`difference off`<br>`statistics off`|
@@ -292,13 +292,13 @@ These headers are limited only to own characters and will return ? (`undefined`)
 |`Extractor Max`|`expr player.Underworld.ExtractorMax`<br>`difference off`<br>`statistics off`|
 |`Max Souls`|`expr player.Underworld.MaxSouls`<br>`difference off`<br>`statistics off`|
 |`Extractor Hourly`|`expr player.Underworld.ExtractorHourly`<br>`difference off`<br>`statistics off`|
-|`Gold Pit Max`|`expr player.Underworld.GoldPitMax`<br>`format x ? fnumber(x) : undefined`<br>`difference off`<br>`statistics off`|
-|`Gold Pit Hourly`|`expr player.Underworld.GoldPitHourly`<br>`format x ? fnumber(x) : undefined`<br>`difference off`<br>`statistics off`|
+|`Gold Pit Max`|`expr player.Underworld.GoldPitMax`<br>`format this ? fnumber(this) : undefined`<br>`difference off`<br>`statistics off`|
+|`Gold Pit Hourly`|`expr player.Underworld.GoldPitHourly`<br>`format this ? fnumber(this) : undefined`<br>`difference off`<br>`statistics off`|
 |`Time Machine Thirst`|`expr player.Underworld.TimeMachineThirst`<br>`difference off`<br>`statistics off`|
 |`Time Machine Max`|`expr player.Underworld.TimeMachineMax`<br>`difference off`<br>`statistics off`|
 |`Time Machine Daily`|`expr player.Underworld.TimeMachineDaily`<br>`difference off`<br>`statistics off`|
-|`Underworld Building`|`expr player.Underworld.Upgrade.Building`<br>`width 180`<br>`format x ? UnderworldBuildings[x] : ''`<br>`difference off`<br>`statistics off`|
-|`Underworld Building Finish`|`expr player.Underworld ? player.Underworld.Upgrade.Finish : -1`<br>`format x < 0 ? '' : datetime(x)`<br>`difference off`<br>`statistics off`|
+|`Underworld Building`|`expr player.Underworld.Upgrade.Building`<br>`width 180`<br>`format this ? UnderworldBuildings[this] : ''`<br>`difference off`<br>`statistics off`|
+|`Underworld Building Finish`|`expr player.Underworld ? player.Underworld.Upgrade.Finish : -1`<br>`format this < 0 ? '' : datetime(this)`<br>`difference off`<br>`statistics off`|
 |`Woodcutter Max`|`expr player.Fortress.WoodcutterMax`<br>`difference off`<br>`statistics off`|
 |`Quarry Max`|`expr player.Fortress.QuarryMax`<br>`difference off`<br>`statistics off`|
 |`Academy Max`|`expr player.Fortress.AcademyMax`<br>`difference off`<br>`statistics off`|
