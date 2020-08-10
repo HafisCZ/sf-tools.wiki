@@ -5,6 +5,7 @@ _The default options can be overwritten by local options, but will not be affect
 # Public
 |Header|Default options|
 |:-:|:--|
+|`Name`|`expr player.Name`<br>`difference off`<br>`statistics off`|
 |`ID`|`expr player.ID`<br>`difference off`<br>`statistics off`|
 |`Identifier`|`expr player.Identifier`<br>`difference off`<br>`statistics off`|
 |`Guild ID`|`expr player.Group.ID \|\| ''`<br>`difference off`<br>`statistics off`|
