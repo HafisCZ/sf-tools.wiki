@@ -1,3 +1,5 @@
+You can read the [old manual here](https://sftools.mar21.eu/manual.html)!
+
 # Basics
 [How to create a HAR file](https://github.com/HafisCZ/sf-tools/wiki/1.-How-to-create-a-HAR-file)
 
