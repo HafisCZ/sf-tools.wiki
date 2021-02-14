@@ -1,4 +1,4 @@
-> [Inventory Manager](https://github.com/HafisCZ/sf-tools/wiki/)   | 
+> [Inventory Manager](https://github.com/HafisCZ/sf-tools/wiki/%5BWIP%5D-Tools-Overview#inventory-manager)   | 
   [Headers](https://github.com/HafisCZ/sf-tools/wiki/)   |
 ----
 This page contains start guides for the different SFTools in the [index](https://sftools.mar21.eu/index.html).
