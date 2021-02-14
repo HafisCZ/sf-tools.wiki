@@ -24,9 +24,9 @@ Switch between toons by clicking on their pictures. A pink frame surrounds the c
 #### 1 - Equiped Items Area
 List of current equipped items on the selected toon. 
 
-<img src="https://imgur.com/MsxiW0U.gif" width="20" height="25"> Right Click Item : displays the details for that item.
+<img src="https://imgur.com/MsxiW0U.gif" width="20" height="25"> Right Click Item : displays the details for that item. Repeat to revert.
 
-<img src="https://imgur.com/xWSfNXF.gif" width="20" height="25"> Left Click Item : **selects that item** and filters the items in the Alternative Items Area leaving only items of the same type that can replace it directly.
+<img src="https://imgur.com/xWSfNXF.gif" width="20" height="25"> Left Click Item : **selects that item** and filters the items in the Alternative Items Area leaving only items of the same type that can replace it directly. Repeat or select another to revert.
 
 #### 2 - Alternative Items Area
 By default all items not equipped in the currently selected toon are listed. <br> **Selecting an item** in the Equiped Items Area **narrows that list** down to suitable replacements. In that case you can **flip** any **item card by clicking it**, displaying the effects of swapping it with the equipped one. You can **flip all item cards** by clicking the top-right `Flip All` **button**. 
