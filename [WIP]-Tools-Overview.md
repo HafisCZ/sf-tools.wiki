@@ -40,4 +40,36 @@ This area shows a summary of the **stats and numbers** of the currently selected
 
 
 ![](https://ResourceManagerSummary.png)
+
+----
+
+<br>
+
+----
+## Dungeon Simulator
+> _**Uses the latest uploaded [capture](https://github.com/HafisCZ/sf-tools/wiki/1.-How-to-create-a-HAR-file) of your chars / copied captures or manual input to enable simulation of dungeon fights.**_
+
+> HINT: HOVER OVER SOME OF THE FIELDS FOR INPUT TIPS
+
+### Character Input
+
+#### Mode 1: Load own char from latest capture
+Click the top-left button `Poll saved characters`. You are prompted to choose one of **your** chars, if you haven't uploaded any yet: Start [here](https://github.com/HafisCZ/sf-tools/wiki/1.-How-to-create-a-HAR-file)!
+
+#### Mode 2: Copy char from stats module
+Go to the Statistics module and copy the desired char by right-clicking it's name in a table. If it's your own char from an earlier timestamp you can still get your companions copied if you check the `Load inventory & companions` box in the `Files` tab.
+
+
+#### Mode 3: Fill the fields manually
+Field `Crit`refers to the weapon enchantment: `Sword of Vengeance: Crit. hit = + 5% damage`;<br>
+Field `Shadow of the Cowboy` refers to the glove enchantment by the same name (aka Reaction Score);
+Click on the pictures of the companions to switch to them so you can input their data if needed.
+
+### Configuration
+#### Computation Variables
+Fields near `Simulate`button: on the right input the number of threads (up to number of processor cores for best performance); on the left place the number of simulated fights per thread ( precision increases with number of iterations at the cost of increased computation times)
+#### Dungeon Enemy
+Select the dungeon from the top drop down list -> Select the floor from the bottom drop down list
+Tip: you can use the keyboard to search either by name or number of the dungeon/floor.
+
 ____
