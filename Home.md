@@ -2,8 +2,15 @@ You can read the [old manual here](https://sftools.mar21.eu/manual.html)!
 
 # Basics
 [How to create a HAR file](https://github.com/HafisCZ/sf-tools/wiki/1.-How-to-create-a-HAR-file)
-# Modules Overview
-[How to create a HAR file](https://github.com/HafisCZ/sf-tools/wiki/%5BWIP%5D-Tools-Overview)
+
+***
+
+# [Module Overview](https://github.com/HafisCZ/sf-tools/wiki/%5BWIP%5D-Tools-Overview)
+[Inventory Manager](https://github.com/HafisCZ/sf-tools/wiki/%5BWIP%5D-Tools-Overview#inventory-manager)   | 
+[Dungeon Simulator](https://github.com/HafisCZ/sf-tools/wiki/%5BWIP%5D-Tools-Overview#dungeon-simulator)   |
+
+***
+
 # Statistics Module
 ## Categories & Headers
 [Categories & Headers](https://github.com/HafisCZ/sf-tools/wiki/2.-Categories-&-Headers)<br>
@@ -24,3 +31,5 @@ You can read the [old manual here](https://sftools.mar21.eu/manual.html)!
 
 ## Tracking
 [Trackers](https://github.com/HafisCZ/sf-tools/wiki/6.-Trackers)
+
+***
