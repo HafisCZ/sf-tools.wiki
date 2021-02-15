@@ -1,5 +1,5 @@
 > [Inventory Manager](https://github.com/HafisCZ/sf-tools/wiki/%5BWIP%5D-Tools-Overview#inventory-manager)   | 
-  [Headers](https://github.com/HafisCZ/sf-tools/wiki/)   |
+  [Dungeon Simulator](https://github.com/HafisCZ/sf-tools/wiki/%5BWIP%5D-Tools-Overview#dungeon-simulator)   |
 ----
 This page contains start guides for the different SFTools in the [index](https://sftools.mar21.eu/index.html).
 
@@ -74,4 +74,13 @@ Fields near `Simulate` button: on the right input the number of threads (up to n
 Select the dungeon from the top drop down list -> Select the floor from the bottom drop down list
 Tip: Once you click on the field you can use the keyboard to search either by name or number of the dungeon/floor.
 
+### Execution
+Just click `Simulate` and wait for the calculations to finish. On long calculations the screen will fade in an out.
+
+### Results
+The results are presented in graph form.
+
+The vertical axis represents the remaining boss HP at the end of the fight in percentage.
+
+The horizontal axis represents the simulated fights ordered from lower to higher final boss HP.
 ____
