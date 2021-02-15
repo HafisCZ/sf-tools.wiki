@@ -61,15 +61,17 @@ Go to the Statistics module and copy the desired char by right-clicking it's nam
 
 
 #### Mode 3: Fill the fields manually
-Field `Crit`refers to the weapon enchantment: `Sword of Vengeance: Crit. hit = + 5% damage`;<br>
+Field `Crit` refers to the weapon enchantment: `Sword of Vengeance: Crit. hit = + 5% damage`;<br>
 Field `Shadow of the Cowboy` refers to the glove enchantment by the same name (aka Reaction Score);
+
+
 Click on the pictures of the companions to switch to them so you can input their data if needed.
 
 ### Configuration
 #### Computation Variables
-Fields near `Simulate`button: on the right input the number of threads (up to number of processor cores for best performance); on the left place the number of simulated fights per thread ( precision increases with number of iterations at the cost of increased computation times)
+Fields near `Simulate` button: on the right input the number of threads (up to number of processor cores for best performance); on the left place the number of simulated fights per thread ( precision increases with number of iterations at the cost of increased computation times)
 #### Dungeon Enemy
 Select the dungeon from the top drop down list -> Select the floor from the bottom drop down list
-Tip: you can use the keyboard to search either by name or number of the dungeon/floor.
+Tip: Once you click on the field you can use the keyboard to search either by name or number of the dungeon/floor.
 
 ____
