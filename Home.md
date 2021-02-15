@@ -7,7 +7,7 @@ You can read the [old manual here](https://sftools.mar21.eu/manual.html)!
 
 # [Module Overview](https://github.com/HafisCZ/sf-tools/wiki/%5BWIP%5D-Tools-Overview)
 [Inventory Manager](https://github.com/HafisCZ/sf-tools/wiki/%5BWIP%5D-Tools-Overview#inventory-manager)   | 
-[Dungeon Simulator](https://github.com/HafisCZ/sf-tools/wiki/%5BWIP%5D-Tools-Overview#dungeon-simulator)   |
+🔥 [Dungeon Simulator](https://github.com/HafisCZ/sf-tools/wiki/%5BWIP%5D-Tools-Overview#dungeon-simulator) |
 
 ***
 
