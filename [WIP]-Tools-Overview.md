@@ -51,7 +51,7 @@ This area shows a summary of the **stats and numbers** of the currently selected
 
 ### Character Input
 
-#### Mode 1: Load own char from latest capture
+#### Mode 1: Load <u>own</u> chars from <u>_latest capture_</u>👈 
 Click the top-left button `Poll saved characters`. You are prompted to choose one of **your** chars, if you haven't uploaded any yet: Start [here](https://github.com/HafisCZ/sf-tools/wiki/1.-How-to-create-a-HAR-file)!
 
 #### Mode 2: Copy char from stats module
