@@ -64,17 +64,16 @@ Go to the Statistics module and copy the desired char by right-clicking it's nam
 Field `Crit` refers to the weapon enchantment: `Sword of Vengeance: Crit. hit = + 5% damage`;<br>
 Field `Shadow of the Cowboy` refers to the glove enchantment by the same name (aka Reaction Score);
 
-
-Click on the pictures of the companions to switch to them so you can input their data if needed.
+Click on a companion box under `Player` (with the pictures)to switch to them so you can input their data if needed.
 
 ### Configuration
 #### Computation Variables
 Fields near `Simulate` button: on the right input the number of threads (up to number of processor cores for best performance); on the left place the number of simulated fights per thread ( precision increases with number of iterations at the cost of increased computation times)
 #### Dungeon Enemy
-Select the dungeon from the top drop down list -> Select the floor from the bottom drop down list
+Under `Enemy` -> Select the dungeon from the top drop down list -> Select the floor from the bottom drop down list
 
 Tip 1: Once you click on the field you can use the keyboard to search either by name or number of the dungeon/floor.<br>
-Tip 2:** Solo dungeons **are in **black**. **Companion** aided **dungeons** are highlighted in <i style="text-shadow:5px 5px 8px rgb(107,79,187);">purple</i>.
+Tip 2:** Solo dungeons **are in **black**. **Companion** aided **dungeons** are highlighted in **purple**
 ### Execution
 Just click `Simulate` and wait for the calculations to finish. On long calculations the UI will fade in an out.
 
@@ -85,10 +84,4 @@ The vertical axis represents the remaining boss HP at the end of the fight in pe
 
 The horizontal axis represents the simulated fights ordered from lower to higher final boss HP.
 
-{::options parse_block_html="true" /}
-
-<i class="fab fa-gitlab" style="color:rgb(107,79,187); font-size:.85em" aria-hidden="true"></i>&nbsp;&nbsp;
-The webcast I want to announce - [Register here][webcast-link]!
-&nbsp;&nbsp;<i class="fab fa-gitlab" style="color:rgb(107,79,187); font-size:.85em" aria-hidden="true"></i>
-{: .alert .alert-webcast}
 ____
