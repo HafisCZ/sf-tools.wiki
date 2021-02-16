@@ -52,7 +52,7 @@ This area shows a summary of the **stats and numbers** of the currently selected
 ### Character Input
 
 #### Mode 1: Load <u>own</u> chars from <u>_latest capture_</u>👈 
-Click the top-left button `Poll saved characters`. You are prompted to choose one of **your** chars, if you haven't uploaded any yet: Start [here](https://github.com/HafisCZ/sf-tools/wiki/1.-How-to-create-a-HAR-file)!
+Click the top-left button `Poll saved characters`. You are prompted to choose one of **your** chars, if you haven't uploaded any yet: **Start [here](https://github.com/HafisCZ/sf-tools/wiki/1.-How-to-create-a-HAR-file)**!
 
 #### Mode 2: Copy char from stats module
 Go to the Statistics module and copy the desired char by right-clicking it's name in a table. _Companions are not included_. 
@@ -61,7 +61,7 @@ If it's your own char from an earlier timestamp you can still get your companion
 
 
 #### Mode 3: Fill the fields manually
-Field `Crit` refers to the weapon [enchantment](https://forum-int.sfgame.net/showpost.php?p=40328&postcount=7): `Sword of Vengeance: Crit. hit = + 5% damage`;<br>
+Field `Crit` refers to the weapon [enchantment](https://forum-int.sfgame.net/showpost.php?p=40328&postcount=7) `Sword of Vengeance` -> +5% damage on critical hits;<br>
 Field `Shadow of the Cowboy` refers to the glove [enchantment](https://forum-int.sfgame.net/showpost.php?p=40328&postcount=7) by the same name (aka Reaction Score);
 
 Click on a companion box under `Player` (with the pictures) to switch to them so you can input their data if needed.
@@ -73,11 +73,11 @@ Fields near `Simulate` button: on the right input the number of threads (up to n
 #### Dungeon Enemy
 Under `Enemy` -> Select the dungeon from the top drop down list -> Select the floor from the bottom drop down list
 
->Tip 1: Once you click on the field you can do a <u>keyboard search</u> either by <u>name or number</u> of the dungeon/floor 
-<br>Hint: for <u>Shadow Dungeons: add 100</u> to the dungeon number (e.g. "101" = 1<sup>st</sup> dungeon of shadow world -> Desecrated Catacombs )
+<u>Tip 1</u>: Once you click on the field you can do a <u>keyboard search</u> either by <u>name or number</u> of the dungeon/floor. 
+<br> To search <u>Shadow Dungeons</u> by number: <u>add 100</u> to it's light equivalent </u> (e.g. "101" = 1<sup>st</sup> dungeon of shadow world -> Desecrated Catacombs )
 
 
->Tip 2: **Solo dungeons** are in **black**. <u>Companion aided</u> dungeons are highlighted in <u>purple</u>
+<u>Tip 2</u>: **Solo dungeons** are in **black**. <u>Companion aided</u> dungeons are highlighted in <u>purple</u>
 ### Execution
 Just click `Simulate` and wait for the calculations to finish. On long calculations the UI will fade in an out.
 
