@@ -73,9 +73,11 @@ Fields near `Simulate` button: on the right input the number of threads (up to n
 #### Dungeon Enemy
 Under `Enemy` -> Select the dungeon from the top drop down list -> Select the floor from the bottom drop down list
 
-Tip 1: Once you click on the field you can use the keyboard to search either by name or number of the dungeon/floor 
-<br>Hint: for Shadow Dungeons: add 100 to the dungeon number (e.g. "101" = first dungeon of shadow world -> Desecrated Catacombs .<br>
-Tip 2: **Solo dungeons **are in **black**. **Companion** aided **dungeons** are highlighted in **purple**
+>Tip 1: Once you click on the field you can do a <u>keyboard search</u> either by <u>name or number</u> of the dungeon/floor 
+<br>Hint: for <u>Shadow Dungeons: add 100</u> to the dungeon number (e.g. "101" = 1<sup>st</sup> dungeon of shadow world -> Desecrated Catacombs )
+
+
+>Tip 2: **Solo dungeons** are in **black**. <u>Companion aided</u> dungeons are highlighted in <u>purple</u>
 ### Execution
 Just click `Simulate` and wait for the calculations to finish. On long calculations the UI will fade in an out.
 
