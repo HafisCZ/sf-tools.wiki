@@ -71,13 +71,17 @@ Click on a companion box under `Player` (with the pictures) to switch to them so
 Fields near `Simulate` button: on the right input the number of threads (up to number of processor cores for best performance); on the left place the number of simulated fights per thread ( precision increases with number of iterations at the cost of increased computation times)
 
 #### Dungeon Enemy
+##### All enemies
 Under `Enemy` -> Select the dungeon from the top drop down list -> Select the floor from the bottom drop down list
 
 <u>Tip 1</u>: Once you click on the field you can do a <u>keyboard search</u> either by <u>name or number</u> of the dungeon/floor. 
 <br> To search <u>Shadow Dungeons</u> by number: <u>add 100</u> to it's light equivalent </u> (e.g. "101" = 1<sup>st</sup> dungeon of shadow world -> Desecrated Catacombs )
 
-
 <u>Tip 2</u>: **Solo dungeons** are in **black**. <u>Companion aided</u> dungeons are highlighted in <u>purple</u>
+
+##### Open Dungeons
+If you [poll]() your captured char you can use this drop-list to choose from the dungeons that you can fight in-game. Keyboard search still works.
+
 ### Execution
 Just click `Simulate` and wait for the calculations to finish. On long calculations the UI will fade in an out.
 
