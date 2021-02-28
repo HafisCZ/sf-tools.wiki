@@ -80,7 +80,7 @@ Under `Enemy` -> Select the dungeon from the top drop down list -> Select the fl
 <u>Tip 2</u>: **Solo dungeons** are in **black**. <u>Companion aided</u> dungeons are highlighted in <u>purple</u>
 
 ##### Current Dungeon Enemies
-If you [poll](https://github.com/HafisCZ/sf-tools/wiki/%5BWIP%5D-Tools-Overview#mode-1-load-own-chars-from-latest-capture) your captured char you can use this drop-list to choose from the dungeons that you can fight in-game. Keyboard search still works.
+If you [poll](https://github.com/HafisCZ/sf-tools/wiki/%5BWIP%5D-Tools-Overview#mode-1-load-own-char-and-companions-from-latest-capture) your captured char you can use this drop-list to choose from the dungeons that you can fight in-game. Keyboard search still works.
 
 ### Execution
 Just click `Simulate` and wait for the calculations to finish. On long calculations the UI will fade in an out.
