@@ -54,8 +54,8 @@ This area shows a summary of the **stats and numbers** of the currently selected
 #### Mode 1: Load <u>own</u> char and companions from <u>_latest capture_</u>👈 
 Click the top-left button `Poll saved characters`. You are prompted to choose one of **your** chars, if you haven't uploaded any yet: **Start [here](https://github.com/HafisCZ/sf-tools/wiki/1.-How-to-create-a-HAR-file)**!
 
-#### Mode 2: Copy char from stats module
-Go to the Statistics module and copy the desired char by right-clicking it's name in a table. _Companions are not included_. 
+#### Mode 2: Copy char from [stats module](https://sftools.mar21.eu/stats.html)
+Go to the [Statistics](https://sftools.mar21.eu/stats.html) module and copy the desired char by right-clicking it's name in a table. _Companions are not included_. 
 
 If it's your own char from an earlier timestamp you can still get your companions copied if you check the `Load inventory & companions` box in the `Files` tab.
 
