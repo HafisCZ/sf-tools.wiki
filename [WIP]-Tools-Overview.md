@@ -52,7 +52,7 @@ This area shows a summary of the **stats and numbers** of the currently selected
 ### Character Input
 
 #### Mode 1: Load <u>own</u> char and companions from <u>_latest capture_</u> 👈 [RECOMMENDED]
-Click the top-left button `Poll saved characters`. You are prompted to choose one of **your** chars, if you haven't uploaded any yet: **Start [here](https://github.com/HafisCZ/sf-tools/wiki/1.-How-to-create-a-HAR-file)**!
+Click the top-left button `Poll saved characters`. You are prompted to choose one of **your** chars, if you haven't uploaded any yet: **Start [here](https://github.com/HafisCZ/sf-tools/wiki/1.-How-to-create-a-HAR-file) or better yet [here](https://github.com/HafisCZ/sf-tools/wiki/2.-How-to-use-Endpoint)**!
 
 #### Mode 2: Copy char from [stats module](https://sftools.mar21.eu/stats.html)
 Go to the [Statistics](https://sftools.mar21.eu/stats.html) module and copy the desired char by right-clicking it's name in a table. _Companions are not included_. 
