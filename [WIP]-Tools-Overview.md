@@ -70,7 +70,7 @@ Note: `1.` is good to analyze foreign chars and `2.` to check your chances at an
 The fields are editable so that it's easy **to analyze the impact of certain changes** on the chars. Initial populating by [Mode 1](https://github.com/HafisCZ/sf-tools/wiki/%5BWIP%5D-Tools-Overview#mode-1-load-own-char-and-companions-from-latest-capture--recommended) is recommended.
 
 Field `Crit` refers to the weapon [enchantment/witch scroll](https://forum-int.sfgame.net/showpost.php?p=40328&postcount=7) `Sword of Vengeance` -> +5% damage on critical hits;<br>
-Field `Shadow of the Cowboy` refers to the glove [enchantment/witch scroll](https://forum-int.sfgame.net/showpost.php?p=40328&postcount=7) by the same name (aka Reaction Score);
+Field `Shadow of the Cowboy` refers to the glove [enchantment/witch scroll](https://forum-int.sfgame.net/showpost.php?p=40328&postcount=7) by the same name (aka Reaction Score); <br>
 Fields `Item Min`and `Item Max` refer to raw weapon damages.
 
 Click on a companion box under `Player` (with the pictures) to switch to them so you can input their data if needed.
