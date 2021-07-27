@@ -63,7 +63,7 @@ Go to the [Statistics](https://sftools.mar21.eu/stats.html) module and copy the 
 1. `Copy` populates the actual char but not its companions
 2. `Copy with companions` Populates also the companions for your chars only. :warning: Check the `Load inventory & companions` box in the `Files` tab beforehand.
 
-Note: `1.` is good to analyze foreign chars and `2.` is good to check your chances at an early timestamp. Otherwise use [Mode 1](https://github.com/HafisCZ/sf-tools/wiki/%5BWIP%5D-Tools-Overview#mode-1-load-own-char-and-companions-from-latest-capture--recommended).
+Note: `1.` is good to analyze foreign chars and `2.` to check your chances at an early timestamp. Otherwise use [Mode 1](https://github.com/HafisCZ/sf-tools/wiki/%5BWIP%5D-Tools-Overview#mode-1-load-own-char-and-companions-from-latest-capture--recommended).
 
 
 #### Mode 3: Fill the fields manually [Not recommended]
