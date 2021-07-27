@@ -9,7 +9,7 @@ This page contains start guides for the different SFTools in the [index](https:/
 
 ----
 ## Inventory Manager
-> _**Uses the latest uploaded [capture](https://github.com/HafisCZ/sf-tools/wiki/1.-How-to-create-a-HAR-file) of your chars to enable quick and detailed item comparison and induced changes upon your `toons = (char+companions)`. Includes a blacksmith resource manager.**_
+> _**Uses the latest uploaded [capture](https://github.com/HafisCZ/sf-tools/wiki/1.-How-to-create-a-HAR-file) of your chars to enable quick and detailed item comparison and induced changes upon your `toons = (char+companions)`. <br> Includes a blacksmith resource manager.**_
 
 #### Character selection
 You are prompted to choose one of **your** chars, if you haven't uploaded any yet: Start [here](https://github.com/HafisCZ/sf-tools/wiki/1.-How-to-create-a-HAR-file)!
@@ -54,24 +54,38 @@ This area shows a summary of the **stats and numbers** of the currently selected
 #### Mode 1: Load <u>own</u> char and companions from <u>_latest capture_</u> 👈 [RECOMMENDED]
 Click the top-left button `Poll saved characters`. You are prompted to choose one of **your** chars, if you haven't uploaded any yet: **Start [here](https://github.com/HafisCZ/sf-tools/wiki/1.-How-to-create-a-HAR-file) or better yet [here](https://github.com/HafisCZ/sf-tools/wiki/2.-How-to-use-Endpoint)**!
 
+:warning: Following modes preclude the option to choose from `Currently open dungeons` and by extension to sim `All` open dungeons
+
 #### Mode 2: Copy char from [stats module](https://sftools.mar21.eu/stats.html)
-Go to the [Statistics](https://sftools.mar21.eu/stats.html) module and copy the desired char by right-clicking it's name in a table. _Companions are not included_. 
+![copychar](https://i.imgur.com/G6n4Bec.png)
 
-If it's your own char from an earlier timestamp you can still get your companions copied if you check the `Load inventory & companions` box in the `Files` tab.
+Go to the [Statistics](https://sftools.mar21.eu/stats.html) module and copy the desired char by right-clicking it's name in a table:
+1. `Copy` populates the actual char but not its companions
+2. `Copy with companions` Populates also the companions for your chars only. :warning: Check the `Load inventory & companions` box in the `Files` tab beforehand.
+
+Note: `1.` is good to analyze foreign chars and `2.` is good to check your chances at an early timestamp. Otherwise use [Mode 1](https://github.com/HafisCZ/sf-tools/wiki/%5BWIP%5D-Tools-Overview#mode-1-load-own-char-and-companions-from-latest-capture--recommended).
 
 
-#### Mode 3: Fill the fields manually
-Field `Crit` refers to the weapon [enchantment](https://forum-int.sfgame.net/showpost.php?p=40328&postcount=7) `Sword of Vengeance` -> +5% damage on critical hits;<br>
-Field `Shadow of the Cowboy` refers to the glove [enchantment](https://forum-int.sfgame.net/showpost.php?p=40328&postcount=7) by the same name (aka Reaction Score);
+#### Mode 3: Fill the fields manually [Not recommended]
+The fields are editable so that it's easy **to analyze the impact of certain changes** on the chars. Initial populating by [Mode 1](https://github.com/HafisCZ/sf-tools/wiki/%5BWIP%5D-Tools-Overview#mode-1-load-own-char-and-companions-from-latest-capture--recommended) is recommended.
+
+Field `Crit` refers to the weapon [enchantment/witch scroll](https://forum-int.sfgame.net/showpost.php?p=40328&postcount=7) `Sword of Vengeance` -> +5% damage on critical hits;<br>
+Field `Shadow of the Cowboy` refers to the glove [enchantment/witch scroll](https://forum-int.sfgame.net/showpost.php?p=40328&postcount=7) by the same name (aka Reaction Score);
+Fields `Item Min`and `Item Max` refer to raw weapon damages.
 
 Click on a companion box under `Player` (with the pictures) to switch to them so you can input their data if needed.
 
 ### Configuration
 #### Computation Variables
-Fields near `Simulate` button: on the right input the number of threads (up to number of processor cores for best performance); on the left place the number of simulated fights per thread ( precision increases with number of iterations at the cost of increased computation times)
+![sdfsd](https://i.imgur.com/cEdXc18.png)
+<br> On the left input the number of threads (up to number of processor cores for best performance);
+<br> On the right place the number of simulated fights per thread ( precision increases with number of iterations at the cost of increased computation times)
+<br> The total iterations count per dungeon will be _\<number of threads\>_ \* _\<number of iterations per thread\>_
+
+
 
 #### Dungeon Enemy
-##### All dungeon enemies
+##### Full list of dungeon enemies
 Under `Enemy` -> Select the dungeon from the top drop down list -> Select the floor from the bottom drop down list
 
 <u>Tip 1</u>: Once you click on the field you can do a <u>keyboard search</u> either by <u>name or number</u> of the dungeon/floor. 
@@ -80,16 +94,21 @@ Under `Enemy` -> Select the dungeon from the top drop down list -> Select the fl
 <u>Tip 2</u>: **Solo dungeons** are in **black**. <u>Companion aided</u> dungeons are highlighted in <u>purple</u>
 
 ##### Current Dungeon Enemies
-If you [poll](https://github.com/HafisCZ/sf-tools/wiki/%5BWIP%5D-Tools-Overview#mode-1-load-own-char-and-companions-from-latest-capture) your captured char you can use this drop-list to choose from the dungeons that you can fight in-game. Keyboard search still works.
+If you use [Mode 1](https://github.com/HafisCZ/sf-tools/wiki/%5BWIP%5D-Tools-Overview#mode-1-load-own-char-and-companions-from-latest-capture--recommended) you can use this drop-list to choose from the dungeons that you can fight in-game. Keyboard search still works.
 
-### Execution
-Just click `Simulate` and wait for the calculations to finish. On long calculations the UI will fade in an out.
-
-### Results
-The results are presented in graph form.
-
-The vertical axis represents the remaining boss HP at the end of the fight in percentage.
-
+### Execution and Results
+Click `Simulate` to simulate the selected dungeon enemy. <br>
+The results are presented in graph form.<br>
+The vertical axis represents the remaining boss HP at the end of the fight in percentage.<br>
 The horizontal axis represents the simulated fights ordered from lower to higher final boss HP.
+
+
+Click `All` to simulate all currently open dungeon enemies.<br>
+The results present the list of open dungeons ordered by highest win chance in %. 
+![DungList](https://i.imgur.com/jmb1r8L.png)
+
+Note: On long calculations the UI will fade in an out. Just wait for them to finish ( you can leave it in the background).
+
+
 
 ____
