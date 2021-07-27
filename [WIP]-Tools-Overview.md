@@ -79,9 +79,9 @@ Click on a companion box under `Player` (with the pictures) to switch to them so
 #### Computation Variables
 ![sdfsd](https://i.imgur.com/cEdXc18.png)
 <br> On the left input the number of threads (up to number of processor cores for best performance);
-<br> On the right place the number of simulated fights per thread ( precision increases with number of iterations at the cost of increased computation times)
+<br> On the right place the number of simulated fights per each of those threads 
 <br> The total iterations count per dungeon will be _\<number of threads\>_ \* _\<number of iterations per thread\>_
-
+<br> Precision increases with number of iterations at the cost of increased computation times
 
 
 #### Dungeon Enemy
