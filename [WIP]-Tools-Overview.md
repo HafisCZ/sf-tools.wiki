@@ -104,7 +104,8 @@ The horizontal axis represents the simulated fights ordered from lower to higher
 
 
 Click `All` to simulate all currently open dungeon enemies.<br>
-The results present the list of open dungeons ordered by highest win chance in %. 
+The results present the list of open dungeons ordered by highest win chance in %.
+
 ![DungList](https://i.imgur.com/jmb1r8L.png)
 
 Note: On long calculations the UI will fade in an out. Just wait for them to finish ( you can leave it in the background).
