@@ -62,7 +62,7 @@ ____
 
 Go to the [Statistics](https://sftools.mar21.eu/stats.html) module and copy the desired char by right-clicking it's name in a table:
 1. `Copy` populates the actual char but not its companions. Good to analyze foreign chars
-2. `Copy with companions` populates also the companions for your chars only. Good to check your chances at an early timestamp.
+2. `Copy with companions` populates also companion data for own chars only. Good to check your chances at an early timestamp.
 
 > :warning: This mode precludes the option to choose from `Currently open dungeons` and by extension to sim `All` open dungeons
 ____
