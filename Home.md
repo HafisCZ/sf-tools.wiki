@@ -3,8 +3,7 @@
 
 > **You can read the [old manual here](https://sftools.mar21.eu/manual.html)!**
 
-# Basics
-[Create a capture of your char](https://github.com/HafisCZ/sf-tools/wiki/Create-a-capture-of-your-char) :
+# Upload your char
 
 
 **Mode 1** -> Versatile -> Capture any player/guild and much more! : [How to create a HAR file](https://github.com/HafisCZ/sf-tools/wiki/1.-How-to-create-a-HAR-file)<br>
