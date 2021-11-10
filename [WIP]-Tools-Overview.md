@@ -113,7 +113,7 @@ The results present the list of open dungeons ordered by highest win chance in %
 
 ![DungList](https://i.imgur.com/jmb1r8L.png)
 
-Note: On long calculations the loading pinguin will make you company ;P . Just wait for them to finish ( you can leave it in the background).
+Note: On long calculations the loading pinguin will make you company <img src="https://raw.githubusercontent.com/HafisCZ/sf-tools/gh-pages/res/favicon.png" width="20"> . Just wait for them to finish ( you can leave it in the background).
 
 
 
