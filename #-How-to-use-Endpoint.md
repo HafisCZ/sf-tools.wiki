@@ -1,7 +1,7 @@
 Endpoint is a method of capture that retrieves the information directly from the game server to SFTools which makes it very fast and convenient.
 
 # Drawbacks
-The capture is restricted to your own char (including your guild info) and its guildmates. This is to keep SFTools Playa approved. If you want to "spy" someone from a different guild you must use the traditional [HAR capture method](https://github.com/HafisCZ/sf-tools/wiki/1.-How-to-create-a-HAR-file) !
+The capture is restricted to your own char (including your guild info) and its guildmates. This is to keep SFTools Playa approved. If you want to "spy" someone from a different guild you must use the traditional [HAR capture method](https://github.com/HafisCZ/sf-tools/wiki/%23-How-to-create-a-HAR-file) !
 
 # How to do it?
 1. Start the Import
