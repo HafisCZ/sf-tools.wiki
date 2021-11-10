@@ -53,27 +53,30 @@ This area shows a summary of the **stats and numbers** of the currently selected
 
 #### Mode 1: Load <u>own</u> char and companions from <u>_latest capture_</u> 👈 [RECOMMENDED]
 Click the top-left button `Poll saved characters`. You are prompted to choose one of **your** chars, if you haven't uploaded any yet: **Start [here](https://github.com/HafisCZ/sf-tools/wiki/%23-How-to-create-a-HAR-file) or better yet [here](https://github.com/HafisCZ/sf-tools/wiki/%23-How-to-use-Endpoint)**!
+____
 
-:warning: Following modes preclude the option to choose from `Currently open dungeons` and by extension to sim `All` open dungeons
+
 
 #### Mode 2: Copy char from [stats module](https://sftools.mar21.eu/stats.html)
 ![copychar](https://i.imgur.com/G6n4Bec.png)
 
 Go to the [Statistics](https://sftools.mar21.eu/stats.html) module and copy the desired char by right-clicking it's name in a table:
-1. `Copy` populates the actual char but not its companions
-2. `Copy with companions` Populates also the companions for your chars only. :warning: Check the `Load inventory & companions` box in the `Files` tab beforehand.
+1. `Copy` populates the actual char but not its companions. Good to analyze foreign chars
+2. `Copy with companions` populates also the companions for your chars only. Good to check your chances at an early timestamp.
 
-Note: `1.` is good to analyze foreign chars and `2.` to check your chances at an early timestamp. Otherwise use [Mode 1](https://github.com/HafisCZ/sf-tools/wiki/%5BWIP%5D-Tools-Overview#mode-1-load-own-char-and-companions-from-latest-capture--recommended).
+> :warning: This mode precludes the option to choose from `Currently open dungeons` and by extension to sim `All` open dungeons
+____
 
-
-#### Mode 3: Fill the fields manually [Not recommended]
-The fields are editable so that it's easy **to analyze the impact of certain changes** on the chars. Initial populating by [Mode 1](https://github.com/HafisCZ/sf-tools/wiki/%5BWIP%5D-Tools-Overview#mode-1-load-own-char-and-companions-from-latest-capture--recommended) is recommended.
+#### Mode 3: Fill the fields manually
+The fields are editable so you can use that to easily **analyze the impact of certain changes** on the chars if you prime it with mode 1 you don't even loose the Sim All option.
 
 Field `Crit` refers to the weapon [enchantment/witch scroll](https://forum-int.sfgame.net/showpost.php?p=40328&postcount=7) `Sword of Vengeance` -> +5% damage on critical hits;<br>
 Field `Shadow of the Cowboy` refers to the glove [enchantment/witch scroll](https://forum-int.sfgame.net/showpost.php?p=40328&postcount=7) by the same name (aka Reaction Score); <br>
 Fields `Item Min`and `Item Max` refer to raw weapon damages.
 
 Click on a companion box under `Player` (with the pictures) to switch to them so you can input their data if needed.
+____
+____
 
 ### Configuration
 #### Computation Variables
@@ -83,7 +86,7 @@ Click on a companion box under `Player` (with the pictures) to switch to them so
 <br> The total iterations count per dungeon will be _\<number of threads\>_ \* _\<number of iterations per thread\>_
 <br> Precision increases with number of iterations at the cost of increased computation times
 
-
+____
 #### Dungeon Enemy
 ##### Full list of dungeon enemies
 Under `Enemy` -> Select the dungeon from the top drop down list -> Select the floor from the bottom drop down list
@@ -94,8 +97,10 @@ Under `Enemy` -> Select the dungeon from the top drop down list -> Select the fl
 <u>Tip 2</u>: **Solo dungeons** are in **black**. <u>Companion aided</u> dungeons are highlighted in <u>purple</u>
 
 ##### Current Dungeon Enemies
-If you use [Mode 1](https://github.com/HafisCZ/sf-tools/wiki/%5BWIP%5D-Tools-Overview#mode-1-load-own-char-and-companions-from-latest-capture--recommended) you can use this drop-list to choose from the dungeons that you can fight in-game. Keyboard search still works.
+If you use [Mode 1](https://github.com/HafisCZ/sf-tools/wiki/%5BWIP%5D-Tools-Overview#mode-1-load-own-char-and-companions-from-latest-capture--recommended) you can use this drop-list to choose from the dungeons that you can fight in-game. Keyboard search still works. The full list choice will sync with this one to ease successive dungeons simulation,
 
+____
+____
 ### Execution and Results
 Click `Simulate` to simulate the selected dungeon enemy. <br>
 The results are presented in graph form.<br>
@@ -108,7 +113,7 @@ The results present the list of open dungeons ordered by highest win chance in %
 
 ![DungList](https://i.imgur.com/jmb1r8L.png)
 
-Note: On long calculations the UI will fade in an out. Just wait for them to finish ( you can leave it in the background).
+Note: On long calculations the loading pinguin will make you company ;P . Just wait for them to finish ( you can leave it in the background).
 
 
 
