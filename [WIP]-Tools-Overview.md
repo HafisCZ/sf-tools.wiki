@@ -9,10 +9,10 @@ This page contains start guides for the different SFTools in the [index](https:/
 
 ----
 ## Inventory Manager
-> _**Uses the latest uploaded [capture](https://github.com/HafisCZ/sf-tools/wiki/1.-How-to-create-a-HAR-file) of your chars to enable quick and detailed item comparison and induced changes upon your `toons = (char+companions)`. <br> Includes a blacksmith resource manager.**_
+> _**Uses the latest uploaded [capture](https://github.com/HafisCZ/sf-tools/wiki/%23-How-to-create-a-HAR-file) of your chars to enable quick and detailed item comparison and induced changes upon your `toons = (char+companions)`. <br> Includes a blacksmith resource manager.**_
 
 #### Character selection
-You are prompted to choose one of **your** chars, if you haven't uploaded any yet: Start [here](https://github.com/HafisCZ/sf-tools/wiki/1.-How-to-create-a-HAR-file)!
+You are prompted to choose one of **your** chars, if you haven't uploaded any yet: Start [here](https://github.com/HafisCZ/sf-tools/wiki/%23-How-to-create-a-HAR-file)!
 
 If you choose the wrong char click `Go Back` button to get back to this screen.
 
@@ -52,7 +52,7 @@ This area shows a summary of the **stats and numbers** of the currently selected
 ### Character Input
 
 #### Mode 1: Load <u>own</u> char and companions from <u>_latest capture_</u> 👈 [RECOMMENDED]
-Click the top-left button `Poll saved characters`. You are prompted to choose one of **your** chars, if you haven't uploaded any yet: **Start [here](https://github.com/HafisCZ/sf-tools/wiki/1.-How-to-create-a-HAR-file) or better yet [here](https://github.com/HafisCZ/sf-tools/wiki/2.-How-to-use-Endpoint)**!
+Click the top-left button `Poll saved characters`. You are prompted to choose one of **your** chars, if you haven't uploaded any yet: **Start [here](https://github.com/HafisCZ/sf-tools/wiki/%23-How-to-create-a-HAR-file) or better yet [here](https://github.com/HafisCZ/sf-tools/wiki/%23-How-to-use-Endpoint)**!
 
 :warning: Following modes preclude the option to choose from `Currently open dungeons` and by extension to sim `All` open dungeons
 
