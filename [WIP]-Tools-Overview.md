@@ -68,7 +68,7 @@ Go to the [Statistics](https://sftools.mar21.eu/stats.html) module and copy the 
 ____
 
 #### Mode 3: Fill the fields manually
-The fields are editable so you can use that to easily **analyze the impact of certain changes** on the chars if you prime it with mode 1 you don't even loose the Sim All option.
+The fields are editable so you can use that to easily **analyze the impact of certain changes** on the chars. If you prime it with mode 1 you don't even loose the Sim All option.
 
 Field `Crit` refers to the weapon [enchantment/witch scroll](https://forum-int.sfgame.net/showpost.php?p=40328&postcount=7) `Sword of Vengeance` -> +5% damage on critical hits;<br>
 Field `Shadow of the Cowboy` refers to the glove [enchantment/witch scroll](https://forum-int.sfgame.net/showpost.php?p=40328&postcount=7) by the same name (aka Reaction Score); <br>
