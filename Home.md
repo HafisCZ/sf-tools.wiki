@@ -6,10 +6,10 @@
 # Upload your char
 
 
-**Mode 1** -> Versatile -> Capture any player/guild and much more! : [How to create a HAR file](https://github.com/HafisCZ/sf-tools/wiki/1.-How-to-create-a-HAR-file)<br>
+**Mode 1** -> Versatile -> Capture any player/guild and much more! : [How to create a HAR file](https://github.com/HafisCZ/sf-tools/wiki/%23--How-to-create-HAR-files)<br>
 
 
-**Mode 2** ->  Fast and reliable ->  Own Player/Guild and Guildmates   : [How to use Endpoint](https://github.com/HafisCZ/sf-tools/wiki/2.-How-to-use-Endpoint)
+**Mode 2** ->  Fast and reliable ->  Own Player/Guild and Guildmates   : [How to use Endpoint](https://github.com/HafisCZ/sf-tools/wiki/%23-How-to-use-Endpoint)
 
 ***
 
