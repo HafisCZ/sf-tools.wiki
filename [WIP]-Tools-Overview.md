@@ -82,8 +82,14 @@ ____
 #### Computation Variables
 ![sdfsd](https://i.imgur.com/cEdXc18.png)
 <br> On the left input the number of threads (up to number of processor cores for best performance);
-<br> On the right place the number of simulated fights per each of those threads 
-<br> The total iterations count per dungeon will be _\<number of threads\>_ \* _\<number of iterations per thread\>_
+<br> On the right place the number of iterations.
+
+
+|Simulation Type | Total Iterations|
+| :--------: | ----- |
+| Single | _\<number of threads\>_ \* _\<number of iterations\>_ |
+| All |  _\<number of iterations\>_ per dungeon enemy<br> _\<number of threads\>_ are for distributing the load|
+
 <br> Precision increases with number of iterations at the cost of increased computation times
 
 ____
