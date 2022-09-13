@@ -38,4 +38,7 @@
 ## Tracking
 [Trackers](https://github.com/HafisCZ/sf-tools/wiki/6.-Trackers)
 
+## Extra Tips
+[Managing DB](https://github.com/HafisCZ/sf-tools/wiki/Extra-Tips#managing-your-database)
+
 ***
