@@ -41,4 +41,6 @@
 ## Extra Tips
 [Managing DB](https://github.com/HafisCZ/sf-tools/wiki/Extra-Tips#managing-your-database)
 
+#Translation
+##[Translation Guide]https://github.com/HafisCZ/sf-tools/wiki/Translation Guide
 ***
