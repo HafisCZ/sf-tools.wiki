@@ -1,3 +1,6 @@
+##Your contribution
+SFTools makes an effort to reach and be understood by all players. There's an option to have the page to different languages. But for that we need your help filling the gaps. This is a guide to help you translate SFTools to your language for all to enjoy.
+
 ## Translating with Crowdin
 
 Recently, translation for SFTools was moved to Crowdin. You can find project page [here](https://crowdin.com/project/sftools).
