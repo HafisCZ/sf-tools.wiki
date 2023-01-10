@@ -9,7 +9,7 @@ It filters your database according to your specified expressions ( top right to 
 Add "?profile=`<Profile ID>`" to the end of  url to change to that profile. Can be appended after the slot modifier to the url no problem.
 You can find the `Profile ID` bellow the profile name within parenthesis.
 
-e.g. `https://sftools.mar21.eu/stats?slot=1?profile=dce1`
+e.g. `https://sftools.mar21.eu/stats?slot=1&profile=dce1`
 
 ### Actions
 Under `⚙️ Settings` tab you will find Actions textbox. You can specify operations you want done to your files or player/group captures upon upload. Such as tagging, removing certain players/groups, etc. via expressions.
