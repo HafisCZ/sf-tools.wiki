@@ -25,6 +25,9 @@
 
 ![Save All as HAR](https://sftools.mar21.eu/res/tut1.png)
 
+> :warning: &nbsp; **_DON'T SHARE THE HAR FILE WITH NO ONE IT CONTAINS SENSITIVE DATA_**  &nbsp; :warning:<br>
+&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&nbsp; ⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇<br>
+Instead, you can export a JSON with all the relevant data in [Statistics](https://sftools.mar21.eu/stats.html) (search bellow where you import -> image bellow) and share it safely.
 ----
 6. Import the file to the database:
 
@@ -33,12 +36,6 @@ Module &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Instructions | Guide
 :-------------------------:|:-------------------------:|:-------------------------:
 [Statistics](https://sftools.mar21.eu/stats.html) | Navigate over to the **Files** tab.(top bar)<br>Click `Import from File` (top right).<br>Choose your file. |  ![Import](https://i.imgur.com/hLysHfX.png)
 [Pet Simulator](https://sftools.mar21.eu/pets.html)<br>&<br>[Dungeon&nbsp;Simulator](https://sftools.mar21.eu/dungeons.html) | Click `Poll saved characters` (top-left).<br>Char list and import buttons should appear.<br>Choose `HAR` import. Choose your file.   |  ![Import Sim](https://i.imgur.com/1BkDKtv.png)
-
-
-> :warning: &nbsp; **_DON'T SHARE THE HAR FILE WITH NO ONE IT CONTAINS SENSITIVE DATA_**  &nbsp; :warning:<br>
-&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&nbsp; ⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇<br>
-Instead, you can export a JSON with all the relevant data in [Statistics](https://sftools.mar21.eu/stats.html) (search bellow where you import it in the image above) and share it safely.
-
 
 ----
 7. Good captures appear in the Files tab of [Statistics](https://sftools.mar21.eu/stats.html) module as follows:<br>
