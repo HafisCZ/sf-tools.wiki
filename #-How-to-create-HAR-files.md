@@ -27,7 +27,7 @@
 
 > :warning: &nbsp; **_DON'T SHARE THE HAR FILE WITH NO ONE IT CONTAINS SENSITIVE DATA_**  &nbsp; :warning:<br>
 &ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&nbsp; ⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇<br>
-Instead, you can export a JSON with all the relevant data in [Statistics](https://sftools.mar21.eu/stats.html) (search bellow where you import -> image bellow) and share it safely.
+Instead, you can export a JSON in [Statistics](https://sftools.mar21.eu/stats.html) and share it safely. (Search bellow where you import -> image bellow)
 ----
 6. Import the file to the database:
 
