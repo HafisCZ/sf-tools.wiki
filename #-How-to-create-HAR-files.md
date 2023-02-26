@@ -25,7 +25,7 @@
 
 ![Save All as HAR](https://sftools.mar21.eu/res/tut1.png)
 
-> :warning: &nbsp; **_DON'T SHARE THE HAR FILE WITH NO ONE IT CONTAINS SENSITIVE DATA_**  &nbsp; :warning:<br>
+> :warning: &nbsp; **_DON'T SHARE THE HAR FILE WITH NO ONE! -> IT CONTAINS SENSITIVE DATA_**  &nbsp; :warning:<br>
 &ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&nbsp; ⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇⬇<br>
 Instead, you can export a JSON in [Statistics](https://sftools.mar21.eu/stats.html) and share it safely. (Search bellow where you import -> image bellow)
 ----
