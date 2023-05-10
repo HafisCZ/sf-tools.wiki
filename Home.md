@@ -1,8 +1,5 @@
 > This wiki covers some of the tools listed in the [index](https://sftools.mar21.eu/index.html).
 
-
-> **You can read the [old manual here](https://sftools.mar21.eu/manual.html)!**
-
 # Upload your char
 
 
