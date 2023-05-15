@@ -36,7 +36,7 @@
 [Trackers](https://github.com/HafisCZ/sf-tools/wiki/6.-Trackers)
 
 ## Extra Tips
-[Managing DB](https://github.com/HafisCZ/sf-tools/wiki/Extra-Tips#managing-your-database)
+[Managing DB](https://github.com/HafisCZ/sf-tools/wiki/7.-Extra-Tips#managing-your-database)
 
 # Translation
 [Translation Guide](https://github.com/HafisCZ/sf-tools/wiki/Translation-Guide)
