@@ -6,7 +6,7 @@
 **Mode 1** -> Versatile -> Capture any player/guild and much more! : [How to create HAR files](https://github.com/HafisCZ/sf-tools/wiki/%23-How-to-create-HAR-files)<br>
 
 
-**Mode 2** ->  Fast and reliable ->  Own Player/Guild/Guildmates/Friends/Top50HoF   : [How to use Endpoint](https://github.com/HafisCZ/sf-tools/wiki/%23-How-to-use-Endpoint)
+**Mode 2** ->  Fast and reliable ->  Own Player/Own Guild & Guildmates/Friends/Top50 HoF   : [How to use Endpoint](https://github.com/HafisCZ/sf-tools/wiki/%23-How-to-use-Endpoint)
 
 ***
 
